@@ -1,0 +1,34 @@
+# AI Weekly – December 01, 2026
+## 🔥 This Week in AI
+Within a 48-hour window, two of the world's top AI labs published model upgrades, sparking questions about the accelerating pace of AI advancements. This rapid succession of upgrades signals a significant shift in how AI research is being translated into deployable tools, pushing the boundaries of what AI systems can achieve and raising the bar for innovation.
+
+## 📰 Big Story
+What happens when AI is tasked with discovering new chemical compounds? A recent breakthrough achieved a record in chemistry discovery using AI, demonstrating the vast potential for automated laboratories to streamline fields like drug discovery and materials science. This development enables scientists to explore complex chemical spaces more efficiently, which could lead to breakthroughs in various scientific fields — [Source URL](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/). As AI continues to drive innovation in scientific research, the way we approach complex problems is likely to change dramatically.
+
+## ⚡ Quick Hits
+* Nvidia's decision to tighten controls on its chips with new hires and tracking requirements highlights the growing importance of AI hardware security, as smuggling and diversion become increasingly significant concerns — [Source URL](https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/).
+* Google's backtracking on a controversial AI training policy after criticism from consumer advocates and an investigation into its AI training practices underscores the need for transparency and ethics in AI development — [Source URL](https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/).
+* The release of a new open-source Rust Linux kernel driver for Nvidia GPUs offers a clean-room alternative for users and developers, highlighting the ongoing efforts to improve AI hardware compatibility and security — [Source URL](https://github.com/QuixiAI/nvdriver).
+
+## 📄 Papers Worth Reading
+- **[STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World](http://arxiv.org/abs/2611.39251v1)** by Zhi Cao, Zesen Zhao, Zixuan Lu, Yining Hong et al. — This paper presents a robot agent that learns from embodied experience in a multiphysics world, showcasing significant advancements in schema-thinking and learning capabilities. The research could lead to more robust and adaptive AI agents in real-world environments, capable of handling complex interactions — [PDF](https://arxiv.org/pdf/2611.39251v1.pdf).
+- **[OEIS-Equiv: Evaluating Code Reasoning in Large Language Models via Equivalence Proofs](http://arxiv.org/abs/2611.39250v1)** by Yehua Lin, Yin Chen — The authors introduce a novel method for evaluating code reasoning in large language models through equivalence proofs, providing insights into the capabilities and limitations of current AI systems in understanding and generating code. This work has implications for the development of more reliable and efficient code generation tools — [PDF](https://arxiv.org/pdf/2611.39250v1.pdf).
+- **[Screen2Bench: From Screen Recordings to Faithful and Verifiable Computer-Use Benchmarks](http://arxiv.org/abs/2611.39246v1)** by Yash Maheshwari, Kaustubh D. Dhole, Suhana Bedi, Nigam H. Shah — This work focuses on creating benchmarks for computer-use interactions from screen recordings, enabling more realistic evaluations of AI agents designed for human-computer interaction tasks. The approach can lead to more accurate assessments of AI performance in real-world scenarios — [PDF](https://arxiv.org/pdf/2611.39246v1.pdf).
+
+## 🐙 GitHub Spotlight
+- **[llm.asm](https://github.com/alesha-pro/llm.asm)** — ⭐ 4262 stars this week. This repository showcases a low-level AI model implemented in pure x86-64 assembly, demonstrating the potential for ultra-compact AI applications with minimal dependencies. The project's approach can inspire new strategies for optimizing AI model size and efficiency.
+- **[opengame](https://github.com/nexu-io/opengame)** — ⭐ 4186 stars this week. It provides a comprehensive framework for building and publishing AI-driven games across multiple platforms, including tools for game development and deployment. This highlights the growing intersection of AI and gaming, where AI can enhance game development and player experience.
+- **[waifu2x-image-upscaler-windows](https://github.com/Red2076-arch/waifu2x-image-upscaler-windows)** — ⭐ 1689 stars this week. The project demonstrates the use of AI for image upscaling and denoising, offering a free and open-source solution for enhancing image quality. This technology can be applied in various fields, from photography to digital art, improving the quality of visual content.
+
+## 🎓 One Thing to Learn
+Large Language Models (LLMs) have shown remarkable capabilities in generating coherent and functional code based on natural language prompts, which could significantly impact software development. Understanding how LLMs work, their limitations, and the potential risks associated with generated code is crucial for developers and researchers. As LLMs continue to advance, they may become indispensable tools for software development, making it more accessible and efficient. However, addressing the challenges and risks associated with their use will be essential for their successful integration into development workflows.
+
+## 🚀 Products
+- **fastn** — Utilizes AI to build integrations that customers can customize, offering a new paradigm for integration development and deployment.
+- **AEOsome** — Leverages machine learning to enhance customer experience and sales by getting products recommended by AI.
+- **MAI Cyber 2 Flash** — Provides a low-cost security AI solution with a significant context window, aimed at enhancing security measures for businesses and individuals.
+
+## 👋 Bottom Line
+The pace of AI innovation accelerated this week, with significant advancements in model capabilities, chemistry discovery, and AI-driven research. As AI continues to evolve, understanding these developments and their implications will be crucial for harnessing the potential of AI. The future of AI research and development is likely to be marked by rapid advancements, making it essential to stay informed about the latest breakthroughs and their potential applications.
+
+🔦 SPOTLIGHT: A record-breaking **AI-driven chemistry discovery** — [New AI-Driven Chemistry Discovery](https://techcrunch.com/2026/11/30/new-ai-driven-chemistry-discovery-points-the-way-to-alien-science/). This breakthrough stands out for its potential to transform scientific research and innovation, demonstrating the profound impact AI can have on discovering new chemical compounds and materials, which could lead to significant advancements in various fields.
